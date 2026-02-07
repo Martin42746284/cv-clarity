@@ -1,0 +1,4 @@
+project_id = "urhrjqcrnxmlqwhghcsl"
+
+[functions.analyze-cv]
+verify_jwt = false
